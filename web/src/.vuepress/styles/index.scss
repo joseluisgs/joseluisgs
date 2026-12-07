@@ -169,6 +169,21 @@ html[data-theme='dark'] {
   }
 }
 
+// Centrado exacto del icono (claro y oscuro).
+// En oscuro el borde de 1px encoge la caja de contenido a 22px
+// (48 - 24 de padding - 2 de borde) y el icono de 24px ya no cabe:
+// `margin: 0 auto` se desborda hacia abajo-derecha. El flex lo centra
+// y flex-shrink:0 evita que el icono se comprima.
+.vp-back-to-top-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vp-back-to-top-button .back-to-top-icon {
+  flex-shrink: 0;
+}
+
 // ============================================
 // SCROLLBAR PERSONALIZADO - DEEP NAVY DISCORD
 // ============================================
